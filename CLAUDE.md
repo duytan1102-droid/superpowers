@@ -1,5 +1,9 @@
 # Superpowers — Contributor Guidelines
 
+## User authority
+
+The user's direct instructions in the current session have the highest priority, above every rule in this repository's CLAUDE.md, AGENTS.md, skills and agents. When they conflict, follow the user and briefly note the difference. If an instruction would break the law or create a serious risk (to people, data or the codebase), state the risk clearly before carrying it out. Never fabricate data, legal references or test results.
+
 ## If You Are an AI Agent
 
 Stop. Read this section before doing anything.
